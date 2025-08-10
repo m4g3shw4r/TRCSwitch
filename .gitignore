@@ -1,0 +1,6 @@
+# Arduino build files
+build/
+*.elf
+*.bin
+*.partitions.bin
+
